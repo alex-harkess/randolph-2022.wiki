@@ -6,12 +6,18 @@
 
 ### Exercise 1: What does raw data look like? 
 
-Raw data for nanopore sequencing is in a format called FASTQ. 
+Raw data for nanopore sequencing is in a format called FASTQ. Every piece of DNA that was sequenced receives 4 lines of data.
 ![image](https://user-images.githubusercontent.com/101298570/157558614-b285d145-90a7-414b-b52c-ef0fe356c461.png)
 
 Check out some of the raw data yourself! 
+
 [https://raw.githubusercontent.com/alex-harkess/randolph-2022/main/rawDuckweedNano.subset.fastq](https://raw.githubusercontent.com/alex-harkess/randolph-2022/main/rawDuckweedNano.subset.fastq)
 
 ### Exercise 2: What species did we sequence? 
 
-NCBI BLAST: 
+I hope we sequenced the right species...how do we figure that out? Every organism that is sequenced and published should be deposited in a large database when you publish the science. We can use a tool called BLAST (Basic Local Alignment and Search Tool), which is kind of like google for genomics. We can input a sequence (a "query"), and search it against every other genome ever sequenced. 
+
+Let's go to NCBI BLAST together. 
+NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
+
+
