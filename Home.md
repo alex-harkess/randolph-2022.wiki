@@ -52,7 +52,7 @@ We'll use an overlap-layout-consensus assembler to put this genome together. We 
 
 Step 1: Download the raw reads: https://drive.google.com/open?id=1C34IBb12gAUDKKRixD8gJqueOeDODjqL&authuser=aharkess%40hudsonalpha.org&usp=drive_fs
 
-Step 2: Download the overlaps: 
+Step 2: Download the overlaps: https://www.dropbox.com/s/tg3chdy3w4z8tye/reads.paf.gz?dl=1
 
 Step 3: Run miniasm. 
 
