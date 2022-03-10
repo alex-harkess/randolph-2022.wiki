@@ -27,7 +27,7 @@ But its just a sequence right now. How do we find the genes and annotate it? The
 
 
 Let's try GeSEQ: https://chlorobox.mpimp-golm.mpg.de/geseq.html
-
+-Upload the "unknown_chloroplast.fasta" file to GEseq. Select "Circular" and "land plants". Then press submit! 
 
 
 ### Exercise 3: What species did we sequence? 
