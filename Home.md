@@ -6,7 +6,7 @@
 
 ### Exercise 1: What does raw data look like? 
 
-First, let's look at the raw output from our sequencing run. 
+First, let's look at the raw output from our sequencing run. We are looking at two major metrics: output (in Gigabases and read number) and read length distribution (in kilobases).
 
 Raw data for nanopore sequencing is in a format called FASTQ. Every piece of DNA that was sequenced receives 4 lines of data.
 ![image](https://user-images.githubusercontent.com/101298570/157558614-b285d145-90a7-414b-b52c-ef0fe356c461.png)
