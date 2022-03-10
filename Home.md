@@ -47,4 +47,4 @@ Step 2: Download the overlaps:
 
 Step 3: Run miniasm. 
 
-`miniasm/miniasm -f reads.fq reads.paf.gz > reads.gfa`
+`miniasm/miniasm -f rawDuckweedNano.fastq.gz reads.paf.gz > reads.gfa`
