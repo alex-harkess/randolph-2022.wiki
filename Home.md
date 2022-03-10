@@ -39,8 +39,12 @@ NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
 
 ### Exercise 4: Let's assemble a genome! 
 
+We'll use an overlap-layout-consensus assembler to put this genome together. We will use a program called [miniasm](https://github.com/lh3/miniasm). Miniasm is already installed on each of your computers. 
+
 Step 1: Download the raw reads: https://drive.google.com/open?id=1C34IBb12gAUDKKRixD8gJqueOeDODjqL&authuser=aharkess%40hudsonalpha.org&usp=drive_fs
 
 Step 2: Download the overlaps: 
 
+Step 3: Run miniasm. 
 
+`miniasm/miniasm -f reads.fq reads.paf.gz > reads.gfa`
