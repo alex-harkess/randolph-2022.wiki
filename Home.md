@@ -20,4 +20,6 @@ I hope we sequenced the right species...how do we figure that out? Every organis
 Let's go to NCBI BLAST together. 
 NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
 
+QUESTION: Is the nuclear genome the ONLY genome that a plant has? 
+
 
