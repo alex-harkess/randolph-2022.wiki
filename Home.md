@@ -48,3 +48,7 @@ Step 2: Download the overlaps:
 Step 3: Run miniasm. 
 
 `miniasm/miniasm -f rawDuckweedNano.fastq.gz reads.paf.gz > reads.gfa`
+
+Then convert the .gfa file to .fasta
+
+`awk '/^S/{print ">"$2"\n"$3}' reads.gfa | fold > duckweed.fasta`
