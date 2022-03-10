@@ -37,6 +37,13 @@ I hope we sequenced the right species...how do we figure that out? Every organis
 Let's go to NCBI BLAST together. 
 NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
 
+We'll use BLASTN (nucleotide blast). Paste in a big chunk of the unknown chloroplast into the query box: 
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/101298570/157607824-26a19ea7-22ea-4769-8666-16fc9d0cff55.png">
+
+Then select "somewhat similar sequences"
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/101298570/157607874-0792f791-4487-46c3-87c8-2357c3cf4646.png">
+
+
 ### Exercise 4: Let's assemble a genome! 
 
 We'll use an overlap-layout-consensus assembler to put this genome together. We will use a program called [miniasm](https://github.com/lh3/miniasm). Miniasm is already installed on each of your computers. 
