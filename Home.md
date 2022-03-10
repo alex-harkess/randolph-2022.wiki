@@ -18,7 +18,6 @@ Check out some of the raw data yourself!
 ### Exercise 2: Different kinds of plant genomes
 QUESTION: Is the nuclear genome the ONLY genome that a plant has? 
 
-
 ### Exercise 3: What species did we sequence? 
 
 I hope we sequenced the right species...how do we figure that out? Every organism that is sequenced and published should be deposited in a large database when you publish the science. We can use a tool called BLAST (Basic Local Alignment and Search Tool), which is kind of like google for genomics. We can input a sequence (a "query"), and search it against every other genome ever sequenced. 
