@@ -37,9 +37,10 @@ I hope we sequenced the right species...how do we figure that out? Every organis
 Let's go to NCBI BLAST together. 
 NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
 
-### Exercise 4: How repetitive is our genome?
+### Exercise 4: Let's assemble a genome! 
 
-QUESTION: Do we need to put a whole puzzle together to figure out what the picture probably is?
+Step 1: Download the raw reads: https://drive.google.com/open?id=1C34IBb12gAUDKKRixD8gJqueOeDODjqL&authuser=aharkess%40hudsonalpha.org&usp=drive_fs
 
+Step 2: Download the overlaps: 
 
 
