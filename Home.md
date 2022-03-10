@@ -43,6 +43,8 @@ We'll use BLASTN (nucleotide blast). Paste in a big chunk of the unknown chlorop
 Then select "somewhat similar sequences"
 <img width="544" alt="image" src="https://user-images.githubusercontent.com/101298570/157607874-0792f791-4487-46c3-87c8-2357c3cf4646.png">
 
+Press submit, then wait a couple minutes. 
+
 
 ### Exercise 4: Let's assemble a genome! 
 
